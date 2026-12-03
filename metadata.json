@@ -1,0 +1,8 @@
+{
+  "name": "Remix SANG PENJAGA - Petualangan Desa",
+  "description": "Game open world 3D simulasi penjaga sungai di desa Indonesia dengan misi harian, pembersihan sampah, penangkapan ikan sapu-sapu, dan mancing di empang ala Roblox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
